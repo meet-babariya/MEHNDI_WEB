@@ -1,0 +1,90 @@
+
+<body>
+  <div class="login-bg">
+    <div class="login-card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Mehndi_design_logo.png" alt="Mehndi Logo" class="logo">
+      <h2>Welcome to Mehndi Booking</h2>
+      <p class="subtitle">Login to your account</p>
+      <input id="email" class="input" placeholder="Email">
+      <input id="password" class="input" placeholder="Password" type="password">
+      <button class="login-btn" onclick="login()">Login</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="script.js"></script>
+
+  <style>
+    body, html {
+      height: 100%;
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f6f6f6;
+    }
+    .login-bg {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      background: linear-gradient(120deg, #e0c3fc 0%, #8ec5fc 100%);
+    }
+    .login-card {
+      background: #fff;
+      padding: 2.5rem 2rem 2rem 2rem;
+      border-radius: 16px;
+      box-shadow: 0 8px 32px rgba(44, 62, 80, 0.15);
+      min-width: 340px;
+      max-width: 350px;
+      text-align: center;
+      position: relative;
+    }
+    .logo {
+      width: 64px;
+      height: 64px;
+      margin-bottom: 1rem;
+      border-radius: 50%;
+      box-shadow: 0 2px 8px rgba(44, 62, 80, 0.08);
+    }
+    h2 {
+      margin: 0 0 0.5rem 0;
+      font-size: 1.6rem;
+      color: #2d3436;
+    }
+    .subtitle {
+      color: #636e72;
+      font-size: 1rem;
+      margin-bottom: 1.5rem;
+    }
+    .input {
+      width: 100%;
+      padding: 0.75rem;
+      margin-bottom: 1rem;
+      border: 1px solid #dfe6e9;
+      border-radius: 8px;
+      font-size: 1rem;
+      background: #f9f9f9;
+      transition: border 0.2s;
+      outline: none;
+    }
+    .input:focus {
+      border-color: #8ec5fc;
+      background: #fff;
+    }
+    .login-btn {
+      width: 100%;
+      padding: 0.8rem;
+      background: linear-gradient(90deg, #8ec5fc 0%, #e0c3fc 100%);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 2px 8px rgba(44, 62, 80, 0.08);
+      transition: background 0.2s;
+    }
+    .login-btn:hover {
+      background: linear-gradient(90deg, #e0c3fc 0%, #8ec5fc 100%);
+    }
+  </style>
+</body>
